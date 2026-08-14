@@ -1,0 +1,25 @@
+# Planilhas com dados reais
+*.xlsx
+*.xls
+*.csv
+
+# Arquivos temporários
+~$*.xlsx
+~$*.xls
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Configurações do IDE
+.idea/
+.vscode/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db

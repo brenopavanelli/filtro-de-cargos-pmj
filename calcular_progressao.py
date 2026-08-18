@@ -38,20 +38,18 @@ def calcular_progressao(planilha):
 
         print(f"{coluna} antes avaliada em {formatar_moeda(total_verba)}, teve aumento de {formatar_moeda(aumento_verba)} e foi para {formatar_moeda(verba_pos_progressao)} ")
 
-    dif_de_piso, diminuicao_dif_de_piso = avaliar_dif_de_piso(planilha)
+    dif_de_piso_antes, dif_de_piso_apos, reducao_dif_de_piso = avaliar_dif_de_piso(planilha)
 
-    total_folha_apos += diminuicao_dif_de_piso
+    total_folha_antes += dif_de_piso_antes
+    total_folha_apos += dif_de_piso_apos
 
-    print(f"A Dif de Piso estava em {formatar_moeda(dif_de_piso)} e caiu para {formatar_moeda(diminuicao_dif_de_piso)}")
-    print(f"O Aumento bruto da folha foi {formatar_moeda(aumento_total_folha)}")
+    print(f"O Aumento bruto da folha foi de {formatar_moeda(aumento_total_folha)}")
+    print(f"A Dif de Piso estava em {formatar_moeda(dif_de_piso_antes)} e caiu para {formatar_moeda(dif_de_piso_apos)} diminuindo {formatar_moeda(reducao_dif_de_piso)}")
     print(f"A folha dos servidores do magistério ativos hoje que não receberam sua progressão em 2021 estava em {formatar_moeda(total_folha_antes)} e foi para {formatar_moeda(total_folha_apos)}")
-    print(f"{formatar_moeda(total_folha_apos-total_folha_antes)}")
+    print(f"O Aumento Líquido na folha foi de {formatar_moeda(total_folha_apos-total_folha_antes)}")
     return relatorio_verbas
-
-
 
 arquivo_entrada = "remuneracao.xlsx"
 planilha = pd.read_excel(arquivo_entrada)
-
 
 calcular_progressao(planilha)

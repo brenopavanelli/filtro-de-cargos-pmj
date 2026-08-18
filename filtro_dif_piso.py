@@ -27,5 +27,6 @@ def totalizar_dados(planilha):
 def avaliar_dif_de_piso(planilha):
     dif_de_piso_antes, aumento_sal_padrao = totalizar_dados(planilha)
     dif_de_piso_apos = dif_de_piso_antes - aumento_sal_padrao
+    reducao_dif_de_piso = dif_de_piso_antes - dif_de_piso_apos
 
-    return dif_de_piso_antes, dif_de_piso_apos
+    return dif_de_piso_antes, dif_de_piso_apos, reducao_dif_de_piso

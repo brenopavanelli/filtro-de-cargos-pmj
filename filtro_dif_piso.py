@@ -1,5 +1,4 @@
-import pandas as pd
-from aux_verbas import verbas_para_aumento, verbas_para_diminuicao, PROGRESSAO, gerar_colunas_padrao
+from aux_verbas import verbas_para_diminuicao, PROGRESSAO, gerar_colunas_padrao
 
 def filtrar_dif_de_piso(planilha):
     colunas_dif_de_piso = gerar_colunas_padrao(verbas_para_diminuicao)

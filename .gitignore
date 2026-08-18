@@ -5,7 +5,13 @@
 
 # Arquivos temporários
 ~$*.xlsx
+~$*.xlsx#
 ~$*.xls
+
+# Bloqueios e temporários do LibreOffice
+.~lock.*#
+*.bak
+
 
 # Ambiente virtual
 .venv/

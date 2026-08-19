@@ -76,7 +76,3 @@ def filtrar_ativos_2021():
 
 
 filtrar_ativos_2021()
-
-# concatenar matriculas encontradas com ;
-# analítica e pegar o total
-# separar professor de creche para avaliar diferença de piso, pois aumentar o salario deles diminuiu o vlaor do piso apenas e nao resulta em aumento de custo para a folha
